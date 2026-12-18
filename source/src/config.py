@@ -17,7 +17,7 @@ GITHUBMIRROR_DIR = os.path.join(GIT_ROOT, "githubmirror")
 README_PATH = os.path.join(GIT_ROOT, "README.md")
 SNI_DOMAINS_PATH = os.path.join(SOURCE_ROOT, "config", "sni_domains.json")
 URLS_PATH = os.path.join(SOURCE_ROOT, "config", "urls.json")
-URLS_26_PATH = os.path.join(SOURCE_ROOT, "config", "26_urls.json")
+URLS_MERGED_PATH = os.path.join(SOURCE_ROOT, "config", "merged_urls.json")
 
 # -------------------- ЗАГРУЗКА КОНФИГУРАЦИИ --------------------
 def _load_json_list(path: str, default: list) -> list:
@@ -32,7 +32,11 @@ def _load_json_list(path: str, default: list) -> list:
         return default
 
 URLS = _load_json_list(URLS_PATH, [])
-EXTRA_URLS_FOR_26 = _load_json_list(URLS_26_PATH, [])
+EXTRA_URLS_FOR_MERGED = _load_json_list(URLS_MERGED_PATH, [])
+
+# Номер сборного файла (SNI/CIDR) = количество источников + 1
+MERGED_INDEX = len(URLS) + 1
+MERGED_FILENAME = f"{MERGED_INDEX}.txt"
 
 # Создаём папку зеркала, если она не существует
 os.makedirs(GITHUBMIRROR_DIR, exist_ok=True)
@@ -44,6 +48,6 @@ EXTRA_URL_TIMEOUT = int(os.environ.get("EXTRA_URL_TIMEOUT", "6"))
 EXTRA_URL_MAX_ATTEMPTS = int(os.environ.get("EXTRA_URL_MAX_ATTEMPTS", "2"))
 
 LOCAL_PATHS = [os.path.join(GITHUBMIRROR_DIR, f"{i+1}.txt") for i in range(len(URLS))]
-LOCAL_PATHS.append(os.path.join(GITHUBMIRROR_DIR, "26.txt"))
+LOCAL_PATHS.append(os.path.join(GITHUBMIRROR_DIR, MERGED_FILENAME))
 
 DEFAULT_MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "16"))

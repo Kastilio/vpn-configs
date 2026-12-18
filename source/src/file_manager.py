@@ -9,7 +9,9 @@ from src.config import (
     LOCAL_PATHS,
     GITHUBMIRROR_DIR,
     SNI_DOMAINS_PATH,
-    EXTRA_URLS_FOR_26,
+    EXTRA_URLS_FOR_MERGED,
+    MERGED_INDEX,
+    MERGED_FILENAME,
     EXTRA_URL_TIMEOUT,
     EXTRA_URL_MAX_ATTEMPTS,
 )
@@ -68,16 +70,16 @@ def download_and_save(idx: int) -> tuple[str, int] | None:
         log(f"⚠️ Ошибка при скачивании {file_index}.txt ({url}): {short_msg}")
         return None
 
-# -------------------- 26-й ФАЙЛ --------------------
+# -------------------- СБОРНЫЙ ФАЙЛ (SNI/CIDR) --------------------
 
 def create_filtered_configs() -> str:
-    """Создаёт 26-й файл: конфиги для SNI/CIDR белых списков."""
+    """Создаёт сборный файл: конфиги для SNI/CIDR белых списков."""
     try:
         with open(SNI_DOMAINS_PATH, "r", encoding="utf-8") as f:
             sni_domains = json.load(f)
     except Exception as e:
         log(f"❌ Ошибка загрузки {SNI_DOMAINS_PATH}: {e}")
-        return os.path.join(GITHUBMIRROR_DIR, "26.txt")
+        return os.path.join(GITHUBMIRROR_DIR, MERGED_FILENAME)
 
     # Оптимизация: убираем домены, которые являются подстрокой уже добавленных
     sorted_domains = sorted(sni_domains, key=len)
@@ -90,7 +92,7 @@ def create_filtered_configs() -> str:
         sni_regex = re.compile(r"(?:" + "|".join(re.escape(d) for d in optimized_domains) + r")")
     except Exception as e:
         log(f"❌ Ошибка компиляции Regex: {e}")
-        return os.path.join(GITHUBMIRROR_DIR, "26.txt")
+        return os.path.join(GITHUBMIRROR_DIR, MERGED_FILENAME)
 
     def _extract_host_port(line: str) -> tuple[str, str] | None:
         if not line:
@@ -134,7 +136,7 @@ def create_filtered_configs() -> str:
     max_workers = min(16, (os.cpu_count() or 1) + 4)
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
         for result in concurrent.futures.as_completed(
-            [executor.submit(_process_file_filtering, i) for i in range(1, 26)]
+            [executor.submit(_process_file_filtering, i) for i in range(1, MERGED_INDEX)]
         ):
             all_configs.extend(result.result())
 
@@ -149,26 +151,26 @@ def create_filtered_configs() -> str:
                 allow_http_downgrade=False,
             )
             data, count_removed = filter_insecure_configs(
-                os.path.join(GITHUBMIRROR_DIR, "26.txt"), data, log_enabled=False
+                os.path.join(GITHUBMIRROR_DIR, MERGED_FILENAME), data, log_enabled=False
             )
             configs = data.splitlines()
         except Exception as e:
-            log(f"⚠️ Ошибка при загрузке 26.txt ({url}): {_format_fetch_error(e)}")
+            log(f"⚠️ Ошибка при загрузке {MERGED_FILENAME} ({url}): {_format_fetch_error(e)}")
         return configs, count_removed
 
-    total_insecure_filtered_26 = 0
+    total_insecure_filtered = 0
     with concurrent.futures.ThreadPoolExecutor(
-        max_workers=max(1, min(4, len(EXTRA_URLS_FOR_26)))
+        max_workers=max(1, min(4, len(EXTRA_URLS_FOR_MERGED)))
     ) as executor:
         for future in concurrent.futures.as_completed(
-            [executor.submit(_load_extra_configs, u) for u in EXTRA_URLS_FOR_26]
+            [executor.submit(_load_extra_configs, u) for u in EXTRA_URLS_FOR_MERGED]
         ):
             res_configs, res_count = future.result()
             all_configs.extend(res_configs)
-            total_insecure_filtered_26 += res_count
+            total_insecure_filtered += res_count
 
-    if total_insecure_filtered_26 > 0:
-        log(f"ℹ️ Отфильтровано {total_insecure_filtered_26} небезопасных конфигов для 26.txt")
+    if total_insecure_filtered > 0:
+        log(f"ℹ️ Отфильтровано {total_insecure_filtered} небезопасных конфигов для {MERGED_FILENAME}")
 
     # Дедупликация
     seen_full: set[str] = set()
@@ -188,12 +190,12 @@ def create_filtered_configs() -> str:
             seen_hostport.add(key)
         unique_configs.append(c)
 
-    local_path_26 = os.path.join(GITHUBMIRROR_DIR, "26.txt")
+    local_path_merged = os.path.join(GITHUBMIRROR_DIR, MERGED_FILENAME)
     try:
-        with open(local_path_26, "w", encoding="utf-8") as f:
+        with open(local_path_merged, "w", encoding="utf-8") as f:
             f.write("\n".join(unique_configs))
-        log(f"📁 Создан файл 26.txt с {len(unique_configs)} конфигами")
+        log(f"📁 Создан файл {MERGED_FILENAME} с {len(unique_configs)} конфигами")
     except Exception as e:
-        log(f"⚠️ Ошибка при сохранении 26.txt: {e}")
+        log(f"⚠️ Ошибка при сохранении {MERGED_FILENAME}: {e}")
 
-    return local_path_26
+    return local_path_merged

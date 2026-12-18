@@ -53,26 +53,25 @@
 | 4 | [`4.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/4.txt) | [acymz/AutoVPN](https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt) | 23:55 (МСК) | 18.12.2026 |
 | 5 | [`5.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/5.txt) | [miladtahanian/V2RayCFGDumper](https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt) | 23:55 (МСК) | 18.12.2026 |
 | 6 | [`6.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt) | [roosterkid/openproxylist](https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt) | 00:35 (МСК) | 19.12.2026 |
-| 7 | [`7.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/7.txt) | [Epodonios/v2ray-configs](https://github.com/Epodonios/v2ray-configs/raw/main/Splitted-By-Protocol/trojan.txt) | 14:15 (МСК) | 28.10.2026 |
-| 8 | [`8.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/8.txt) | [ShatakVPN/ConfigForge-V2Ray](https://github.com/ShatakVPN/ConfigForge-V2Ray/raw/refs/heads/main/configs/vless.txt) | 23:55 (МСК) | 18.12.2026 |
-| 9 | [`9.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/9.txt) | [mohamadfg-dev/telegram-v2ray-configs-collector](https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt) | 23:55 (МСК) | 18.12.2026 |
-| 10 | [`10.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/10.txt) | [mheidari98/.proxy](https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless) | 00:35 (МСК) | 19.12.2026 |
-| 11 | [`11.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/11.txt) | [youfoundamin/V2rayCollector](https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt) | 23:41 (МСК) | 14.10.2026 |
-| 12 | [`12.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/12.txt) | [VOID-Anonymity/V.O.I.D-VPN_Bypass](https://github.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/raw/refs/heads/main/url_work.txt) | 23:55 (МСК) | 18.12.2026 |
-| 13 | [`13.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/13.txt) | [cbusifabcap/daily_free_vpn](https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt) | 00:35 (МСК) | 19.12.2026 |
-| 14 | [`14.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/14.txt) | [LalatinaHub/Mineral](https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes) | 23:55 (МСК) | 18.12.2026 |
-| 15 | [`15.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/15.txt) | [miladtahanian/Config-Collector](https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt) | 23:55 (МСК) | 18.12.2026 |
-| 16 | [`16.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/16.txt) | [Pawdroid/Free-servers](https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub) | 00:35 (МСК) | 19.12.2026 |
-| 17 | [`17.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/17.txt) | [MhdiTaheri/V2rayCollector_Py](https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt) | 23:55 (МСК) | 18.12.2026 |
-| 18 | [`18.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/18.txt) | [free18/v2ray](https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt) | 23:55 (МСК) | 18.12.2026 |
-| 19 | [`19.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/19.txt) | [MhdiTaheri/V2rayCollector](https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix) | 23:55 (МСК) | 18.12.2026 |
-| 20 | [`20.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/20.txt) | [Argh94/Proxy-List](https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt) | 23:55 (МСК) | 18.12.2026 |
-| 21 | [`21.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt) | [shabane/kamaji](https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt) | 23:55 (МСК) | 18.12.2026 |
-| 22 | [`22.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt) | [wuqb2i4f/xray-config-toolkit](https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri) | 23:55 (МСК) | 18.12.2026 |
-| 23 | [`23.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt) | [igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia/raw/refs/heads/main/BLACK_VLESS_RUS.txt) | 23:55 (МСК) | 18.12.2026 |
-| 24 | [`24.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt) | [Mr-Meshky/vify](https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt) | 23:55 (МСК) | 18.12.2026 |
-| 25 | [`25.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt) | [V2RayRoot/V2RayConfig](https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt) | 12:55 (МСК) | 07.07.2026 |
-| 26 | [`26.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt) | [Настройка SNI/CIDR](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt) | 00:35 (МСК) | 19.12.2026 |
+| 7 | [`7.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/7.txt) | [ShatakVPN/ConfigForge-V2Ray](https://github.com/ShatakVPN/ConfigForge-V2Ray/raw/refs/heads/main/configs/vless.txt) | 23:55 (МСК) | 18.12.2026 |
+| 8 | [`8.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/8.txt) | [mohamadfg-dev/telegram-v2ray-configs-collector](https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt) | 23:55 (МСК) | 18.12.2026 |
+| 9 | [`9.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/9.txt) | [mheidari98/.proxy](https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless) | 00:35 (МСК) | 19.12.2026 |
+| 10 | [`10.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/10.txt) | [youfoundamin/V2rayCollector](https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt) | 23:41 (МСК) | 14.10.2026 |
+| 11 | [`11.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/11.txt) | [VOID-Anonymity/V.O.I.D-VPN_Bypass](https://github.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/raw/refs/heads/main/url_work.txt) | 23:55 (МСК) | 18.12.2026 |
+| 12 | [`12.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/12.txt) | [cbusifabcap/daily_free_vpn](https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt) | 00:35 (МСК) | 19.12.2026 |
+| 13 | [`13.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/13.txt) | [LalatinaHub/Mineral](https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes) | 23:55 (МСК) | 18.12.2026 |
+| 14 | [`14.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/14.txt) | [miladtahanian/Config-Collector](https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt) | 23:55 (МСК) | 18.12.2026 |
+| 15 | [`15.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/15.txt) | [Pawdroid/Free-servers](https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub) | 00:35 (МСК) | 19.12.2026 |
+| 16 | [`16.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/16.txt) | [MhdiTaheri/V2rayCollector_Py](https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt) | 23:55 (МСК) | 18.12.2026 |
+| 17 | [`17.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/17.txt) | [free18/v2ray](https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt) | 23:55 (МСК) | 18.12.2026 |
+| 18 | [`18.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/18.txt) | [MhdiTaheri/V2rayCollector](https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix) | 23:55 (МСК) | 18.12.2026 |
+| 19 | [`19.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/19.txt) | [Argh94/Proxy-List](https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt) | 23:55 (МСК) | 18.12.2026 |
+| 20 | [`20.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/20.txt) | [shabane/kamaji](https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt) | 23:55 (МСК) | 18.12.2026 |
+| 21 | [`21.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt) | [wuqb2i4f/xray-config-toolkit](https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri) | 23:55 (МСК) | 18.12.2026 |
+| 22 | [`22.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt) | [igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia/raw/refs/heads/main/BLACK_VLESS_RUS.txt) | 23:55 (МСК) | 18.12.2026 |
+| 23 | [`23.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt) | [Mr-Meshky/vify](https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt) | 23:55 (МСК) | 18.12.2026 |
+| 24 | [`24.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt) | [V2RayRoot/V2RayConfig](https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt) | 12:55 (МСК) | 07.07.2026 |
+| 25 | [`25.txt`](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt) | [Настройка SNI/CIDR](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt) | 00:35 (МСК) | 19.12.2026 |
 
 ## 📊 Статистика репозитория
 | Показатель | Значение |
@@ -84,9 +83,9 @@
 
 ## ⚙️ Как это работает
 1. **GitHub Actions** запускает скрипт каждые **9 минут** (автоматически) или вручную.
-2. Скрипт скачивает конфиги из **25 публичных источников** параллельно.
+2. Скрипт скачивает конфиги из **24 публичных источников** параллельно.
 3. Каждый конфиг фильтруется: декодируется Base64, проверяется на наличие протоколов (`vmess://`, `vless://`, `trojan://`, `ss://`, `hysteria://` и др.), удаляются конфиги с `allowinsecure=1`.
-4. **26-й файл** формируется отдельно: из файлов 1–25 отбираются только конфиги, соответствующие заданным SNI/CIDR-правилам, и объединяются с дополнительными источниками.
+4. **25-й файл** формируется отдельно: из файлов 1–24 отбираются только конфиги, соответствующие заданным SNI/CIDR-правилам, и объединяются с дополнительными источниками.
 5. Ссылки на скачивание **v2rayNG**, **Throne** и **Visual C++ Runtimes** автоматически обновляются с GitHub API.
 6. Статистика репозитория (просмотры, клоны) обновляется в README.md.
 7. Все изменения коммитятся и пушатся в репозиторий.
@@ -94,14 +93,14 @@
 ## 🗂 Структура репозитория
 ```text
 .github/workflows/   — CI/CD (авто-обновление каждые 9 мин)
-githubmirror/        — сгенерированные .txt конфиги (26 файлов)
-qr-codes/            — PNG-версии конфигов для импорта по QR (26 файлов)
+githubmirror/        — сгенерированные .txt конфиги (25 файлов)
+qr-codes/            — PNG-версии конфигов для импорта по QR (25 файлов)
 source/              — исходный код и конфигурации генератора
  ├─ main.py          — основной скрипт генерации
  ├─ requirements.txt — зависимости Python
  ├─ config/          — конфигурации
- │   ├─ urls.json        — список источников для конфигов 1-25
- │   ├─ 26_urls.json     — источники для конфига №26
+ │   ├─ urls.json        — список источников для конфигов 1-24
+ │   ├─ merged_urls.json — источники для сборного конфига №25
  │   └─ sni_domains.json — список доменов для SNI (~985 доменов)
  └─ src/             — модули генератора
      ├─ __init__.py        — инициализация пакета
@@ -125,7 +124,7 @@ README.md            — этот файл
 git clone https://github.com/Kastilio/vpn-configs
 cd vpn-configs/source
 python -m pip install -r requirements.txt
-export MY_TOKEN=<GITHUB_TOKEN>   # токен с правом repo, чтобы пушить изменения
+export STATS_TOKEN=<GITHUB_TOKEN>  # токен для получения статистики репозитория (просмотры/клоны)
 python main.py                  # конфиги появятся в ../githubmirror
 ```
 
@@ -149,9 +148,9 @@ python main.py                  # конфиги появятся в ../githubmi
 
 <summary>📋 Общий список актуальных конфигов</summary>
 
-> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt)**, **[6](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt)**, **[22](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt)**, **[23](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt)**, **[24](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt)** и **[25](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt)**.
+> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt)**, **[6](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt)**, **[21](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt)**, **[22](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt)**, **[23](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt)** и **[24](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt)**.
 
-> SNI/CIDR: **[26](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt)**.
+> SNI/CIDR: **[25](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt)**.
 
  - [ ] **Актуальные**
 
@@ -180,7 +179,6 @@ python main.py                  # конфиги появятся в ../githubmi
 23) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt`
 24) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt`
 25) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt`
-26) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt`
 
 🔗 [Ссылка на QR-коды актуальных конфигов](https://github.com/Kastilio/vpn-configs/tree/main/qr-codes)
 </details>
@@ -195,9 +193,9 @@ python main.py                  # конфиги появятся в ../githubmi
 
 **2.** Копируем в буфер обмена:
 
-> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt)**, **[6](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt)**, **[22](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt)**, **[23](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt)**, **[24](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt)** и **[25](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt)**.
+> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt)**, **[6](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt)**, **[21](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt)**, **[22](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt)**, **[23](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt)** и **[24](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt)**.
 
-> SNI/CIDR: **[26](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt)**.
+> SNI/CIDR: **[25](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt)**.
 
  - [ ] **Актуальные**
 
@@ -226,7 +224,6 @@ python main.py                  # конфиги появятся в ../githubmi
 23) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt`
 24) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt`
 25) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt`
-26) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/26.txt`
 
 **3.** Заходим в приложение **«v2rayNG»** и в правом верхнем углу нажимаем на ➕, а затем выбираем **«Импорт из буфера обмена»**.
 
@@ -242,9 +239,9 @@ python main.py                  # конфиги появятся в ../githubmi
 
 **1.** Скачиваем **«v2rayNG»** — [Ссылка](https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk)
 
-> Рекомендованные **«QR-коды»**: **[1](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/1.png)**, **[6](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/6.png)**, **[22](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/22.png)**, **[23](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/23.png)**, **[24](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/24.png)** и **[25](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/25.png)**.
+> Рекомендованные **«QR-коды»**: **[1](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/1.png)**, **[6](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/6.png)**, **[21](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/21.png)**, **[22](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/22.png)**, **[23](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/23.png)** и **[24](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/24.png)**.
 
-> SNI/CIDR: **[26](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/26.png)**.
+> SNI/CIDR: **[25](https://github.com/Kastilio/vpn-configs/blob/main/qr-codes/25.png)**.
 
 **2.** Скачиваем **«QR-коды»** актуальных конфигов — [Ссылка](https://github.com/Kastilio/vpn-configs/tree/main/qr-codes)
 
@@ -324,4 +321,46 @@ python main.py                  # конфиги появятся в ../githubmi
 
 **2.** Копируем в буфер обмена:
 
-> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/ref
+> Рекомендованные списки: **[1](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt)**, **[6](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt)**, **[21](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt)**, **[22](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt)**, **[23](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt)** и **[24](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt)**.
+
+> SNI/CIDR: **[25](https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt)**.
+
+ - [ ] **Актуальные**
+
+1) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/1.txt`
+2) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/2.txt`
+3) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/3.txt`
+4) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/4.txt`
+5) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/5.txt`
+6) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/6.txt`
+7) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/7.txt`
+8) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/8.txt`
+9) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/9.txt`
+10) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/10.txt`
+11) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/11.txt`
+12) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/12.txt`
+13) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/13.txt`
+14) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/14.txt`
+15) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/15.txt`
+16) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/16.txt`
+17) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/17.txt`
+18) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/18.txt`
+19) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/19.txt`
+20) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/20.txt`
+21) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/21.txt`
+22) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/22.txt`
+23) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/23.txt`
+24) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/24.txt`
+25) `https://github.com/Kastilio/vpn-configs/raw/refs/heads/main/githubmirror/25.txt`
+
+**3.** Нажимаем на **«Профили»**, а затем **«Добавить профиль из буфера обмена»**.
+
+**4.** Выделяем все конфиги комбинацией клавиш **«Ctrl + A»**, нажимаем **«Профили»** в верхнем меню, а затем **«Тест задержки (пинга) выбранного профиля»** и дожидаемся окончания теста (во вкладке **«Логи»** появится надпись **«Тест задержек (пинга) завершён!»**)
+
+**5.** Нажимаем на кнопку колонки **«Задержка (пинг)»**.
+
+**6.** В верхней части окна программы активируйте опцию **«Режим TUN»**, установив галочку.
+
+**7.** Выбираем один из конфигов с наименьшим **«Задержка (пинг)»**, а затем нажимаем **«ЛКМ»** и **«Запустить»**.
+
+</details>

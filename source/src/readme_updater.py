@@ -107,12 +107,12 @@ def update_readme_table(repo_stats: dict | None = None):
     table_header = "| № | Файл | Источник | Время | Дата |\n|--|--|--|--|--|"
     table_rows: list[str] = []
 
-    all_urls_with_26 = URLS + [""]  # 26-й файл без внешнего URL
-    for i, url in enumerate(all_urls_with_26, start=1):
+    all_urls_with_merged = URLS + [""]  # сборный файл без внешнего URL
+    for i, url in enumerate(all_urls_with_merged, start=1):
         filename = f"{i}.txt"
         raw_file_url = f"https://github.com/{REPO_NAME}/raw/refs/heads/main/githubmirror/{i}.txt"
 
-        if i <= 25:
+        if i <= len(URLS):
             source_name = extract_source_name(url)
             source_column = f"[{source_name}]({url})"
         else:

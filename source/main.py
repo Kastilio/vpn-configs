@@ -2,7 +2,7 @@ import argparse
 import concurrent.futures
 import os
 import sys
-from src.config import URLS, DEFAULT_MAX_WORKERS
+from src.config import URLS, DEFAULT_MAX_WORKERS, MERGED_INDEX
 from src.logger import updated_files, _UPDATED_FILES_LOCK, LOGS_BY_FILE
 from src.file_manager import download_and_save, create_filtered_configs
 from src.release_fetcher import fetch_latest_release_links, fetch_vc_runtime_link
@@ -30,11 +30,11 @@ def main(dry_run: bool = False):
                 with _UPDATED_FILES_LOCK:
                     updated_files.add(file_index)
 
-    local_path_26 = create_filtered_configs()
-    # Определяем, изменился ли 26-й файл
-    if os.path.exists(local_path_26):
+    local_path_merged = create_filtered_configs()
+    # Определяем, изменился ли сборный файл
+    if os.path.exists(local_path_merged):
         with _UPDATED_FILES_LOCK:
-            updated_files.add(26)
+            updated_files.add(MERGED_INDEX)
 
     # Независимые сетевые запросы выполняем параллельно, чтобы не ждать
     # их последовательно (release links, VC runtime, статистика репозитория).
