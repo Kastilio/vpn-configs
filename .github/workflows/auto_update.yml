@@ -2,7 +2,7 @@ name: Auto Update
 
 on:
   schedule:
-    - cron: "*/9 * * * *"
+    - cron: "0 */3 * * *"  # каждые 3 часа (UTC)
   workflow_dispatch:
 
 concurrency:
